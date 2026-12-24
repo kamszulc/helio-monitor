@@ -1,0 +1,521 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2C7F4EDC74620EE1323B49C9 /* HelioProtocol in Frameworks */ = {isa = PBXBuildFile; productRef = 307F86E93ADA10DB935AAC92 /* HelioProtocol */; };
+		601EE7D8961EF1BF2824A00C /* HelioStore in Frameworks */ = {isa = PBXBuildFile; productRef = 158408F2240E98F11F540D75 /* HelioStore */; };
+		78DE893873EBDA95DFFCF3D9 /* HelioSync in Frameworks */ = {isa = PBXBuildFile; productRef = 037B40B12197B34B37588471 /* HelioSync */; };
+		47A100000000000000000001 /* HelioLanguage in Frameworks */ = {isa = PBXBuildFile; productRef = 47A100000000000000000002 /* HelioLanguage */; };
+		18DE300000000000000000A1 /* HelioDemo in Frameworks */ = {isa = PBXBuildFile; productRef = 18DE300000000000000000A2 /* HelioDemo */; };
+		C7ACE1EAC337AB95DB4FD670 /* HelioBLE in Frameworks */ = {isa = PBXBuildFile; productRef = BA279C11626EE6097FEC0728 /* HelioBLE */; };
+		CEF9AC7BA8534BDF0CA02817 /* HelioAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 087878C1180ADDC127D6DFFD /* HelioAnalytics */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D4E7952BF4C74EF4394231CF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8EE5CFE0F42DDAB679BAE291 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 894B774299B604BDAA2781F5;
+			remoteInfo = HelioMonitor;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		3DCC32317DD324EBAF0A7516 /* HelioMonitor.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = HelioMonitor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5FF75AB51098D207CBDB1E64 /* HelioKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = HelioKit; path = ../Packages/HelioKit; sourceTree = SOURCE_ROOT; };
+		AB62E0186DB11EBCC601CE23 /* HelioMonitorTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HelioMonitorTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7C4E1A2B9D3F4E5A8B6C0D1E /* Shared.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = Shared.xcconfig; path = Config/Shared.xcconfig; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		9E7B841C21DA83D8CB2205E7 /* HelioMonitor */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
+			path = HelioMonitor;
+			sourceTree = "<group>";
+		};
+		E5F5ED023B28803FEBF3B962 /* HelioMonitorTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
+			path = HelioMonitorTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D9355EEC0AE3F6C9995B1020 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2C7F4EDC74620EE1323B49C9 /* HelioProtocol in Frameworks */,
+				C7ACE1EAC337AB95DB4FD670 /* HelioBLE in Frameworks */,
+				601EE7D8961EF1BF2824A00C /* HelioStore in Frameworks */,
+				CEF9AC7BA8534BDF0CA02817 /* HelioAnalytics in Frameworks */,
+				78DE893873EBDA95DFFCF3D9 /* HelioSync in Frameworks */,
+				47A100000000000000000001 /* HelioLanguage in Frameworks */,
+				18DE300000000000000000A1 /* HelioDemo in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		38BEF98FD75E03353B430139 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				5FF75AB51098D207CBDB1E64 /* HelioKit */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		C9AD652F18ABA34ED9070D52 = {
+			isa = PBXGroup;
+			children = (
+				7C4E1A2B9D3F4E5A8B6C0D1E /* Shared.xcconfig */,
+				9E7B841C21DA83D8CB2205E7 /* HelioMonitor */,
+				E5F5ED023B28803FEBF3B962 /* HelioMonitorTests */,
+				38BEF98FD75E03353B430139 /* Packages */,
+				EB95AAACBA1DFE662FABCE38 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EB95AAACBA1DFE662FABCE38 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3DCC32317DD324EBAF0A7516 /* HelioMonitor.app */,
+				AB62E0186DB11EBCC601CE23 /* HelioMonitorTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		894B774299B604BDAA2781F5 /* HelioMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 57F72B69F08685F1D7AD4AA2 /* Build configuration list for PBXNativeTarget "HelioMonitor" */;
+			buildPhases = (
+				7993DD3F35792DC371845A85 /* Sources */,
+				9096AD80FCF8CC296EAD5B80 /* Resources */,
+				D9355EEC0AE3F6C9995B1020 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				9E7B841C21DA83D8CB2205E7 /* HelioMonitor */,
+			);
+			name = HelioMonitor;
+			packageProductDependencies = (
+				307F86E93ADA10DB935AAC92 /* HelioProtocol */,
+				BA279C11626EE6097FEC0728 /* HelioBLE */,
+				158408F2240E98F11F540D75 /* HelioStore */,
+				087878C1180ADDC127D6DFFD /* HelioAnalytics */,
+				037B40B12197B34B37588471 /* HelioSync */,
+				47A100000000000000000002 /* HelioLanguage */,
+				18DE300000000000000000A2 /* HelioDemo */,
+			);
+			productName = HelioMonitor;
+			productReference = 3DCC32317DD324EBAF0A7516 /* HelioMonitor.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A0E4D4318C36E53B2BD0FE72 /* HelioMonitorTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4C86267340FFE31900F9F63D /* Build configuration list for PBXNativeTarget "HelioMonitorTests" */;
+			buildPhases = (
+				DACA60974EBAFB8E59C87292 /* Sources */,
+				75E631EC43FF63B44AB7F692 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7E9E8116F0B72CFD63D09B11 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E5F5ED023B28803FEBF3B962 /* HelioMonitorTests */,
+			);
+			name = HelioMonitorTests;
+			packageProductDependencies = (
+			);
+			productName = HelioMonitorTests;
+			productReference = AB62E0186DB11EBCC601CE23 /* HelioMonitorTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8EE5CFE0F42DDAB679BAE291 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					894B774299B604BDAA2781F5 = {
+						ProvisioningStyle = Automatic;
+					};
+					A0E4D4318C36E53B2BD0FE72 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = B1EDE2CE921BBFBE686E148A /* Build configuration list for PBXProject "HelioMonitor" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				pl,
+			);
+			mainGroup = C9AD652F18ABA34ED9070D52;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A5CEA954E837EDAAA0BBA472 /* XCLocalSwiftPackageReference "../Packages/HelioKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EB95AAACBA1DFE662FABCE38 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				894B774299B604BDAA2781F5 /* HelioMonitor */,
+				A0E4D4318C36E53B2BD0FE72 /* HelioMonitorTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		75E631EC43FF63B44AB7F692 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9096AD80FCF8CC296EAD5B80 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7993DD3F35792DC371845A85 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DACA60974EBAFB8E59C87292 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7E9E8116F0B72CFD63D09B11 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 894B774299B604BDAA2781F5 /* HelioMonitor */;
+			targetProxy = D4E7952BF4C74EF4394231CF /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		15CD11B74252C620B3744C96 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(HELIO_BUNDLE_ID).tests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HelioMonitor.app/HelioMonitor";
+			};
+			name = Release;
+		};
+		18E33CE037B0DEA6EF4D8F17 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				INFOPLIST_KEY_UILaunchScreen_Generation = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(HELIO_BUNDLE_ID)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		2DF1CEFCE0EBCF227FFCA556 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(HELIO_BUNDLE_ID).tests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HelioMonitor.app/HelioMonitor";
+			};
+			name = Debug;
+		};
+		3F174AE09E4CDEC9892E4297 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				INFOPLIST_KEY_UILaunchScreen_Generation = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(HELIO_BUNDLE_ID)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		601BB446FFA579EFFF297835 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7C4E1A2B9D3F4E5A8B6C0D1E /* Shared.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		EC9DD53D14A9D37A31107E5F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7C4E1A2B9D3F4E5A8B6C0D1E /* Shared.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4C86267340FFE31900F9F63D /* Build configuration list for PBXNativeTarget "HelioMonitorTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2DF1CEFCE0EBCF227FFCA556 /* Debug */,
+				15CD11B74252C620B3744C96 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		57F72B69F08685F1D7AD4AA2 /* Build configuration list for PBXNativeTarget "HelioMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3F174AE09E4CDEC9892E4297 /* Debug */,
+				18E33CE037B0DEA6EF4D8F17 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B1EDE2CE921BBFBE686E148A /* Build configuration list for PBXProject "HelioMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EC9DD53D14A9D37A31107E5F /* Debug */,
+				601BB446FFA579EFFF297835 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A5CEA954E837EDAAA0BBA472 /* XCLocalSwiftPackageReference "../Packages/HelioKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../Packages/HelioKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		037B40B12197B34B37588471 /* HelioSync */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HelioSync;
+		};
+		087878C1180ADDC127D6DFFD /* HelioAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HelioAnalytics;
+		};
+		158408F2240E98F11F540D75 /* HelioStore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HelioStore;
+		};
+		307F86E93ADA10DB935AAC92 /* HelioProtocol */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HelioProtocol;
+		};
+		BA279C11626EE6097FEC0728 /* HelioBLE */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HelioBLE;
+		};
+		47A100000000000000000002 /* HelioLanguage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HelioLanguage;
+		};
+		18DE300000000000000000A2 /* HelioDemo */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HelioDemo;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 8EE5CFE0F42DDAB679BAE291 /* Project object */;
+}

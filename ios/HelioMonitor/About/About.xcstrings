@@ -1,0 +1,159 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "fact.estimates" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The results are estimates compared with your own past measurements. They are not a medical test, and the app is not a medical device."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wyniki to szacunki na tle Twoich własnych pomiarów, a nie badanie ani wyrób medyczny."
+          }
+        }
+      }
+    },
+    "fact.independent" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This app is not affiliated with Amazfit or Zepp."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aplikacja nie jest związana z firmami Amazfit i Zepp."
+          }
+        }
+      }
+    },
+    "fact.kinds" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You choose the type of a workout yourself, or it comes from a place you added or from the sport selected on the strap. Older workouts get it from the time they started."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rodzaj treningu wybierasz ręcznie albo wynika z miejsca, które dodasz, lub ze sportu wybranego na opasce. Dawne treningi dostają go z godziny rozpoczęcia."
+          }
+        }
+      }
+    },
+    "license.unreadable" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The license could not be read."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie udało się odczytać licencji."
+          }
+        }
+      }
+    },
+    "licenses" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Licenses"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Licencje"
+          }
+        }
+      }
+    },
+    "licenses.note" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "unstrap documents the strap's protocol, and GRDB is the database on the phone."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "unstrap to opis protokołu opaski, GRDB to baza danych w telefonie."
+          }
+        }
+      }
+    },
+    "network" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reads the Amazfit Helio Strap directly over Bluetooth. It goes online only so that Apple's services can turn the address of a workout place into a point on the map, or a point into an address. Your health data never leaves the phone."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Czyta opaskę Amazfit Helio Strap prosto przez Bluetooth. Z internetem łączy się tylko po to, aby usługi Apple zamieniły adres miejsca treningu na punkt na mapie albo punkt na adres. Dane zdrowotne nie opuszczają telefonu."
+          }
+        }
+      }
+    },
+    "title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O aplikacji"
+          }
+        }
+      }
+    },
+    "version" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wersja"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

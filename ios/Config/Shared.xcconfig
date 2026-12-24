@@ -1,0 +1,9 @@
+// Signing and identifiers for everyone. Put your own values in Local.xcconfig next to this file (not in git),
+// see Local.example.xcconfig. The simulator builds without it.
+
+// The app's bundle id. The tests, the Keychain item and the background task are named after it.
+HELIO_BUNDLE_ID = com.example.heliomonitor
+// Your Apple developer team id. Needed only to build for a real iPhone.
+DEVELOPMENT_TEAM =
+
+#include? "Local.xcconfig"

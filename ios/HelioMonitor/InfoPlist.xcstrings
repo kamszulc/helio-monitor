@@ -1,0 +1,57 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "NSBluetoothAlwaysUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Helio Monitor connects to your Amazfit Helio Strap over Bluetooth to read your heart rate, sleep and other measurements."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Helio Monitor łączy się przez Bluetooth z opaską Amazfit Helio Strap, aby odczytać tętno, sen i pozostałe pomiary."
+          }
+        }
+      }
+    },
+    "NSLocationAlwaysAndWhenInUseUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "With “Always”, your iPhone notices a visit to a workout place even when only the strap detected the workout. Your location stays on the phone, and no route is recorded."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Z opcją „Zawsze” iPhone zauważa pobyt w miejscu treningu także wtedy, gdy trening wykryła tylko opaska. Położenie zostaje w telefonie, a trasy nie zapisujemy."
+          }
+        }
+      }
+    },
+    "NSLocationWhenInUseUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your location is checked when you add a workout place, and once at the start of a workout so that it gets its type by itself. It stays on the phone, and no route is recorded."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Położenie sprawdzamy, gdy dodajesz miejsce treningu i raz na początku treningu, aby sam dostał rodzaj. Zostaje w telefonie, a trasy nie zapisujemy."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

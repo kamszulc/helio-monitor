@@ -1,0 +1,3520 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "basis.nights" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Compared with %(count)lld earlier night."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Compared with %(count)lld earlier nights."
+                }
+              }
+            }
+          }
+        },
+        "pl" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Porównanie z %(count)lld wcześniejszymi nocami."
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Porównanie z %(count)lld wcześniejszymi nocami."
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Porównanie z %(count)lld wcześniejszą nocą."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Porównanie z %(count)lld wcześniejszymi nocami."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "basis.none" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "There are no earlier valid nights to compare with yet."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie ma jeszcze wcześniejszych ważnych nocy do porównania."
+          }
+        }
+      }
+    },
+    "basis.signals.alert" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Readings on recent nights are well outside your usual range."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pomiary z ostatnich nocy wyraźnie odbiegają od Twojej normy."
+          }
+        }
+      }
+    },
+    "basis.signals.unknown" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Too little data to tell whether recent nights are outside your usual range."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Za mało danych, by ocenić, czy ostatnie noce odbiegają od normy."
+          }
+        }
+      }
+    },
+    "basis.signals.usual" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heart rate, temperature and breathing on recent nights are close to your usual range."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tętno, temperatura i oddech z ostatnich nocy są blisko Twojej normy."
+          }
+        }
+      }
+    },
+    "basis.signals.watch" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Some readings on recent nights are outside your usual range."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Część pomiarów z ostatnich nocy odbiega od Twojej normy."
+          }
+        }
+      }
+    },
+    "basis.week" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "The 7-day HRV average comes from %(count)lld night."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "The 7-day HRV average comes from %(count)lld nights."
+                }
+              }
+            }
+          }
+        },
+        "pl" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Średnie HRV z 7 dni pochodzi z %(count)lld nocy."
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Średnie HRV z 7 dni pochodzi z %(count)lld nocy."
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Średnie HRV z 7 dni pochodzi z %(count)lld nocy."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Średnie HRV z 7 dni pochodzi z %(count)lld nocy."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "basis.week.none" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Too few nights for a 7-day HRV average."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Za mało nocy na średnie HRV z 7 dni."
+          }
+        }
+      }
+    },
+    "basis.week.short" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "The 7-day HRV average comes from only %(count)lld night, so it is approximate."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "The 7-day HRV average comes from only %(count)lld nights, so it is approximate."
+                }
+              }
+            }
+          }
+        },
+        "pl" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Średnie HRV z 7 dni pochodzi tylko z %(count)lld nocy, więc jest przybliżone."
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Średnie HRV z 7 dni pochodzi tylko z %(count)lld nocy, więc jest przybliżone."
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Średnie HRV z 7 dni pochodzi tylko z %(count)lld nocy, więc jest przybliżone."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Średnie HRV z 7 dni pochodzi tylko z %(count)lld nocy, więc jest przybliżone."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "calculation.limited.alert" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A usual night scores %(usual)@. The contributors change that by %(sum)@ points in total, but the score is capped at %(limit)@ because your readings on recent nights were well outside your usual range."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zwykła noc to %(usual)@. Składniki zmieniają ten wynik łącznie o %(sum)@ pkt, ale wynik jest ograniczony do %(limit)@, bo pomiary z ostatnich nocy wyraźnie odbiegały od Twojej normy."
+          }
+        }
+      }
+    },
+    "calculation.limited.signal" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A usual night scores %(usual)@. The contributors change that by %(sum)@ points in total, but the score is capped at %(limit)@ because %(name)@ is well outside your usual range."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zwykła noc to %(usual)@. Składniki zmieniają ten wynik łącznie o %(sum)@ pkt, ale wynik jest ograniczony do %(limit)@, bo %(name)@ jest wyraźnie poza Twoją normą."
+          }
+        }
+      }
+    },
+    "calculation.plain" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A usual night scores %(usual)@. The contributors change that by %(sum)@ points in total, so the score is %(score)@."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zwykła noc to %(usual)@. Składniki zmieniają ten wynik łącznie o %(sum)@ pkt, więc wynik to %(score)@."
+          }
+        }
+      }
+    },
+    "contributor.breathing" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Breathing"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oddech"
+          }
+        }
+      }
+    },
+    "contributor.debt" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%(length)@ of debt"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "dług %(length)@"
+          }
+        }
+      }
+    },
+    "contributor.debt.none" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "no debt"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "bez długu"
+          }
+        }
+      }
+    },
+    "contributor.history.days" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not enough history: %(have)lld of %(need)lld days"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Za mało historii: %(have)lld z %(need)lld dni"
+          }
+        }
+      }
+    },
+    "contributor.history.nights" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not enough history: %(have)lld of %(need)lld nights"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Za mało historii: %(have)lld z %(need)lld nocy"
+          }
+        }
+      }
+    },
+    "contributor.lowers" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "lowers the score by %(points)@ points"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "obniża wynik o %(points)@ punktu"
+          }
+        }
+      }
+    },
+    "contributor.lowestHeartRateTiming" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Timing of lowest heart rate"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pora najniższego tętna"
+          }
+        }
+      }
+    },
+    "contributor.need" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "need %(value)@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "potrzeba %(value)@"
+          }
+        }
+      }
+    },
+    "contributor.nightNotValid" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Too little data from this night"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Za mało danych z tej nocy"
+          }
+        }
+      }
+    },
+    "contributor.noEffect" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "doesn't change the score"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nie zmienia wyniku"
+          }
+        }
+      }
+    },
+    "contributor.noScore.unweighted" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not scored, doesn't change the result"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bez oceny, nie zmienia wyniku"
+          }
+        }
+      }
+    },
+    "contributor.noScore.weighted" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not scored, weight %(weight)lld"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bez oceny, waga %(weight)lld"
+          }
+        }
+      }
+    },
+    "contributor.notMeasured" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No reading"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brak pomiaru"
+          }
+        }
+      }
+    },
+    "contributor.ofNight" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%(percent)lld%% into the night"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "po %(percent)lld%% nocy"
+          }
+        }
+      }
+    },
+    "contributor.previousLoad" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yesterday's load"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wczorajsze obciążenie"
+          }
+        }
+      }
+    },
+    "contributor.raises" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "raises the score by %(points)@ points"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "podnosi wynik o %(points)@ punktu"
+          }
+        }
+      }
+    },
+    "contributor.restingHeartRate" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resting heart rate"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tętno spoczynkowe"
+          }
+        }
+      }
+    },
+    "contributor.score.unweighted" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scored %(score)@, doesn't change the result"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ocena %(score)@, nie zmienia wyniku"
+          }
+        }
+      }
+    },
+    "contributor.score.weighted" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scored %(score)@, weight %(weight)lld"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ocena %(score)@, waga %(weight)lld"
+          }
+        }
+      }
+    },
+    "contributor.skinTemperature" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skin temperature"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temperatura skóry"
+          }
+        }
+      }
+    },
+    "contributor.sleep" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sleep"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sen"
+          }
+        }
+      }
+    },
+    "contributor.sleepBalance" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sleep balance"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bilans snu"
+          }
+        }
+      }
+    },
+    "contributor.usual" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "usually %(value)@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "zwykle %(value)@"
+          }
+        }
+      }
+    },
+    "day.back.label" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back to today"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wróć do dzisiejszego dnia"
+          }
+        }
+      }
+    },
+    "day.loading" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loading the day"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wczytuję dzień"
+          }
+        }
+      }
+    },
+    "day.next" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next day"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Następny dzień"
+          }
+        }
+      }
+    },
+    "day.previous" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Previous day"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poprzedni dzień"
+          }
+        }
+      }
+    },
+    "day.today" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Today"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dziś"
+          }
+        }
+      }
+    },
+    "day.yesterday" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yesterday"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wczoraj"
+          }
+        }
+      }
+    },
+    "detail.atLeast" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "at least %(percent)lld%%"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "co najmniej %(percent)lld%%"
+          }
+        }
+      }
+    },
+    "detail.course" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Through the day"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przebieg dnia"
+          }
+        }
+      }
+    },
+    "detail.estimate" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This is an estimate, not a medical device."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To szacunek, nie wyrób medyczny."
+          }
+        }
+      }
+    },
+    "detail.history" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last 30 days"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ostatnie 30 dni"
+          }
+        }
+      }
+    },
+    "detail.history.afterWake" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "After waking, last 30 days"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Po przebudzeniu, ostatnie 30 dni"
+          }
+        }
+      }
+    },
+    "detail.knownAs" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Garmin and Zepp call it %(name)@. This is an estimate, not a medical device."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "U Garmina i w Zepp to %(name)@. To szacunek, nie wyrób medyczny."
+          }
+        }
+      }
+    },
+    "detail.method" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How we calculate it"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jak to liczymy"
+          }
+        }
+      }
+    },
+    "detail.parts" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What goes into it"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Z czego się składa"
+          }
+        }
+      }
+    },
+    "detail.parts.today" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What goes into it today"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Z czego się składa dziś"
+          }
+        }
+      }
+    },
+    "energy.withheld.imported" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This day was imported from Zepp, which has no stress data."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dzień z importu z Zepp, a w nim nie ma stresu."
+          }
+        }
+      }
+    },
+    "energy.withheld.noSleep" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "It will show up after the first night with the strap."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pojawi się po pierwszej nocy z opaską."
+          }
+        }
+      }
+    },
+    "energy.withheld.notWorn" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The strap was off."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opaska była zdjęta."
+          }
+        }
+      }
+    },
+    "estimate.inline" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "estimate"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "szacunek"
+          }
+        }
+      }
+    },
+    "explanation.energy" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How much you have left, from 0 to 100%. Sleep refills it; exercise, stress and being awake drain it."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ile sił zostało, od 0 do 100%. Sen je uzupełnia, a wysiłek, stres i czuwanie zużywają."
+          }
+        }
+      }
+    },
+    "explanation.loadFocus" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What your workouts of the last 28 days were made of, and what they were short of."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Z czego składały się Twoje treningi z ostatnich 28 dni i czego było w nich mało."
+          }
+        }
+      }
+    },
+    "explanation.readiness" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Whether today is a day for a hard workout, from 0 to 100%."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Czy dziś jest dzień na ciężki trening, od 0 do 100%."
+          }
+        }
+      }
+    },
+    "explanation.sleepScore" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A score for last night, from 0 to 100%."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ocena ostatniej nocy od 0 do 100%."
+          }
+        }
+      }
+    },
+    "explanation.vo2Max" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aerobic fitness: how much oxygen per kilogram of body weight you can use in a minute."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wydolność tlenowa: ile tlenu na kilogram ciała potrafisz zużyć w minutę."
+          }
+        }
+      }
+    },
+    "failed.message" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unlock the phone and try again. Nothing was deleted."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odblokuj telefon i spróbuj ponownie. Niczego nie usunięto."
+          }
+        }
+      }
+    },
+    "failed.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn't read your data"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie udało się odczytać danych"
+          }
+        }
+      }
+    },
+    "group.form" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fitness and load"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Forma i obciążenie"
+          }
+        }
+      }
+    },
+    "indicator.energy" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Body battery"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Energia"
+          }
+        }
+      }
+    },
+    "indicator.loadFocus" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Load focus"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rodzaj obciążenia"
+          }
+        }
+      }
+    },
+    "indicator.readiness" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Training readiness"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gotowość do treningu"
+          }
+        }
+      }
+    },
+    "indicator.sleepScore" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sleep score"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ocena snu"
+          }
+        }
+      }
+    },
+    "live.interrupted" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The reading stopped. Trying again."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pomiar się przerwał. Próbuję ponownie."
+          }
+        }
+      }
+    },
+    "live.lastMinutes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last 2 minutes: %(range)@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ostatnie 2 minuty: %(range)@"
+          }
+        }
+      }
+    },
+    "live.noPulse" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No reading. Check that the strap sits snugly."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brak odczytu. Sprawdź, czy opaska dobrze przylega."
+          }
+        }
+      }
+    },
+    "live.notConnected" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The strap isn't connected"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opaska nie jest połączona"
+          }
+        }
+      }
+    },
+    "live.now" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Live"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Na żywo"
+          }
+        }
+      }
+    },
+    "live.silent" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No reading. Check that the strap is on your wrist."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brak odczytu. Sprawdź, czy opaska jest na nadgarstku."
+          }
+        }
+      }
+    },
+    "load.anaerobic" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anaerobic"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beztlenowe"
+          }
+        }
+      }
+    },
+    "load.enough" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enough of every kind"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Każdego rodzaju jest dość"
+          }
+        }
+      }
+    },
+    "load.highAerobic" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "High aerobic"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tlenowe wysokie"
+          }
+        }
+      }
+    },
+    "load.lowAerobic" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Low aerobic"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tlenowe niskie"
+          }
+        }
+      }
+    },
+    "load.missing.anaerobic" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Short of anaerobic"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mało beztlenowego"
+          }
+        }
+      }
+    },
+    "load.missing.highAerobic" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Short of high aerobic"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mało tlenowego wysokiego"
+          }
+        }
+      }
+    },
+    "load.missing.lowAerobic" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Short of low aerobic"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mało tlenowego niskiego"
+          }
+        }
+      }
+    },
+    "load.noMaximumHeartRate" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add your age or maximum heart rate in your profile."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podaj wiek lub tętno maksymalne w profilu."
+          }
+        }
+      }
+    },
+    "load.tooFewDays" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Days with the strap: %(have)lld of %(need)lld."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dni z opaską: %(have)lld z %(need)lld."
+          }
+        }
+      }
+    },
+    "load.tooFewTrainingDays" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Days with a workout: %(have)lld of %(need)lld in the last 28."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dni z treningiem: %(have)lld z %(need)lld w ostatnich 28."
+          }
+        }
+      }
+    },
+    "measure.band" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The lighter band is your usual range: about two out of three ordinary days of the last 60 fall within it."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jaśniejszy pas to Twoja norma: mieści się w niej około dwóch na trzy zwykłe dni z ostatnich 60."
+          }
+        }
+      }
+    },
+    "measure.hrv" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The average variation of the time between heartbeats during sleep (RMSSD)."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Średnia zmienność odstępów między uderzeniami serca podczas snu (RMSSD)."
+          }
+        }
+      }
+    },
+    "measure.liveHeartRate" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The current reading from the strap."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bieżący odczyt z opaski."
+          }
+        }
+      }
+    },
+    "measure.recovery" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last night compared with your usual nights, on a scale of 0–100%."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Porównanie ostatniej nocy z Twoimi zwykłymi nocami, w skali 0–100%."
+          }
+        }
+      }
+    },
+    "measure.respiration" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The average number of breaths per minute during sleep."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Średnia liczba oddechów na minutę podczas snu."
+          }
+        }
+      }
+    },
+    "measure.restingHeartRate" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The lowest 30-minute average during sleep."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Najniższa średnia z 30 minut podczas snu."
+          }
+        }
+      }
+    },
+    "measure.skinTemperature" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Average skin temperature during sleep. Once your usual range is known, we show the difference from it."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Średnia temperatura skóry podczas snu. Gdy znamy normę, pokazujemy różnicę względem niej."
+          }
+        }
+      }
+    },
+    "measure.sleep" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Time asleep during the night, without the time awake. The chart shows hours."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Czas snu w nocy bez przebudzeń. Wykres pokazuje godziny."
+          }
+        }
+      }
+    },
+    "measure.spo2" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Average blood oxygen saturation during sleep. A wrist reading is approximate."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Średnie nasycenie krwi tlenem podczas snu. Pomiar na nadgarstku jest przybliżony."
+          }
+        }
+      }
+    },
+    "measure.steps" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Steps counted by the strap since midnight. The chart shows full days only."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kroki policzone przez opaskę od północy. Wykres pokazuje tylko pełne dni."
+          }
+        }
+      }
+    },
+    "measure.stress" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The average of the strap's readings over the day, on a scale of 1–100%. The chart shows full days only."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Średnia z pomiarów opaski w ciągu dnia, w skali 1–100%. Wykres pokazuje tylko pełne dni."
+          }
+        }
+      }
+    },
+    "method.energy.data" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data: sleep stages, heart rate, HRV, stress and steps from the strap. The app calculates it minute by minute."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dane: fazy snu, tętno, HRV, stres i kroki z opaski. Liczy to aplikacja minuta po minucie."
+          }
+        }
+      }
+    },
+    "method.energy.limits" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limits: after a night without the strap, if you put it on before noon, the day starts from the median of the last 7 mornings and is marked as an estimate; if later, it waits for sleep and starts at 50%. Garmin's Body Battery is calculated differently."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ograniczenia: po nocy bez opaski, założonej do południa, dzień zaczyna się od mediany ostatnich 7 poranków i jest oznaczony jako szacowany; założonej później czeka na sen i zaczyna od 50%. Body Battery Garmina liczy to inaczej."
+          }
+        }
+      }
+    },
+    "method.energy.recharge" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sleep adds energy: more the deeper it is, with a lower heart rate and better HRV, and the less you have left. A minute of exercise takes 0.04 + 0.32 × TRIMP, and just being awake takes 0.0005 of the current energy."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sen dodaje energię: tym więcej, im głębszy, z niższym tętnem i lepszym HRV, i im mniej jej zostało. Minuta wysiłku zabiera 0,04 + 0,32 × TRIMP, a zwykłe czuwanie 0,0005 aktualnej energii."
+          }
+        }
+      }
+    },
+    "method.energy.signals" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When overnight readings are well outside your usual range, sleep gives half and everything else costs one and a half times as much."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gdy nocne pomiary wyraźnie odbiegają od normy, sen daje połowę, a wszystko inne kosztuje półtora raza."
+          }
+        }
+      }
+    },
+    "method.energy.stress" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stress above the threshold for 3 minutes takes 0.04 + 0.007 × the excess. The threshold is the median of your calm readings over 14 days plus 10, kept within 50–70%; with few readings it is 60%."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stres powyżej progu przez 3 minuty zabiera 0,04 + 0,007 × nadwyżka. Próg to mediana Twoich spokojnych odczytów z 14 dni plus 10, w granicach 50–70%; przy małej liczbie odczytów 60%."
+          }
+        }
+      }
+    },
+    "method.loadFocus.data" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data: heart rate during workout minutes of the last 28 days. Everyday movement doesn't count. The app calculates it."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dane: tętno w minutach treningów z ostatnich 28 dni. Zwykły ruch się nie liczy. Liczy to aplikacja."
+          }
+        }
+      }
+    },
+    "method.loadFocus.groups" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Each minute adds its TRIMP to one group: low aerobic below 60% of heart rate reserve, high aerobic 60–85%, anaerobic from 85%."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Każda minuta wnosi swój TRIMP do jednej grupy: tlenowe niskie poniżej 60% rezerwy tętna, tlenowe wysokie 60–85%, beztlenowe od 85%."
+          }
+        }
+      }
+    },
+    "method.loadFocus.limits" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limits: heart rate lags behind short efforts, so in the gym and in BJJ it understates anaerobic work. Zepp and Garmin base this on training effect, so they may show something else."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ograniczenia: tętno nie nadąża za krótkim wysiłkiem, więc na siłowni i w BJJ zaniża wysiłek beztlenowy. Zepp i Garmin liczą to z efektu treningu, więc mogą pokazać co innego."
+          }
+        }
+      }
+    },
+    "method.loadFocus.short" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You are short of a group with less than 40% of the load (low aerobic), 20% (high aerobic) or 10% (anaerobic). It needs 7 days with the strap and 3 days with a workout."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mało jest tego, co ma mniej niż 40% obciążenia (tlenowe niskie), 20% (tlenowe wysokie) albo 10% (beztlenowe). Potrzeba 7 dni z opaską i 3 dni z treningiem."
+          }
+        }
+      }
+    },
+    "method.readiness.advice" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Advice: from 70% a hard workout, 50–69% a moderate one, 30–49% light activity, below that rest. When overnight readings are well outside your usual range, it is always rest."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rada: od 70% ciężki trening, 50–69% umiarkowany, 30–49% lekki ruch, niżej odpoczynek. Gdy nocne pomiary wyraźnie odbiegają od normy, zawsze odpoczynek."
+          }
+        }
+      }
+    },
+    "method.readiness.data" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data: overnight heart rate, HRV and sleep (through recovery), and training load from heart rate. The app calculates it from the strap's readings with its own formula."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dane: nocne tętno, HRV i sen (przez regenerację) oraz obciążenie treningowe z tętna. Liczy to aplikacja z pomiarów opaski, własnym wzorem."
+          }
+        }
+      }
+    },
+    "method.readiness.hard" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A hard workout is 60 TRIMP or more, about an hour at 55% of heart rate reserve, within the last 3 days. It takes up to 30 points and fades to zero after 24 hours, or after 48 at 120 TRIMP and more."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ciężki trening to od 60 TRIMP, czyli około godziny przy 55% rezerwy tętna, z ostatnich 3 dni. Zabiera do 30 punktów i maleje do zera po 24 godzinach, a przy 120 TRIMP i więcej po 48."
+          }
+        }
+      }
+    },
+    "method.readiness.limits" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limits: there is no score without recovery or before 7 days with the strap. It is not the same number as readiness in Zepp."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ograniczenia: bez regeneracji i przed 7 dniami z opaską nie ma wyniku. To inna liczba niż gotowość z Zepp."
+          }
+        }
+      }
+    },
+    "method.readiness.load" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Load takes up to 30 points: 50 for every 1.0 by which the 7-day average exceeds 1.1 of the 42-day average (counted as at least 20)."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obciążenie zabiera do 30 punktów: 50 za każde 1,0, o które średnia z 7 dni przekracza 1,1 średniej z 42 dni (tę liczymy jako co najmniej 20)."
+          }
+        }
+      }
+    },
+    "method.readiness.result" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The score is recovery without the “yesterday's load” contributor, minus points for load, minus points for a hard workout, never below 0%."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wynik to regeneracja bez składnika „wczorajsze obciążenie”, minus punkty za obciążenie, minus punkty za ciężki trening, nie mniej niż 0%."
+          }
+        }
+      }
+    },
+    "method.sleepScore.formula" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The app's formula: 70% duration and 30% continuity. Duration is 100% × (sleep ÷ sleep need)², at most 100%. Continuity is 100% up to 30 minutes awake during the night and falls evenly to 0% at 120 minutes."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wzór aplikacji: 70% długości i 30% ciągłości. Długość to 100% × (sen ÷ potrzeba snu)², najwyżej 100%. Ciągłość to 100% do 30 minut czuwania w nocy i spada równo do 0% przy 120 minutach."
+          }
+        }
+      }
+    },
+    "method.sleepScore.limits" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limits: our formula doesn't rate sleep stages, and we calculate the duration and continuity below ourselves, so they don't have to match the strap's score."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ograniczenia: nasz wzór nie ocenia faz snu, a długość i ciągłość pod spodem liczymy sami, więc nie muszą zgadzać się z oceną opaski."
+          }
+        }
+      }
+    },
+    "method.sleepScore.source" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Source: the strap's score. The strap doesn't say what goes into it. When it gives none, the app calculates one and says so next to it."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Źródło: ocena z opaski. Opaska nie mówi, z czego ją składa. Gdy jej nie poda, liczy ją aplikacja i jest to napisane obok."
+          }
+        }
+      }
+    },
+    "method.vo2Max.formula" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estimate (Jurca's formula): 3.5 × (2.77 for a man − 0.10 × age − 0.17 × BMI − 0.03 × resting heart rate + activity + 18.07)."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Szacunek (wzór Jurca): 3,5 × (2,77 dla mężczyzny − 0,10 × wiek − 0,17 × BMI − 0,03 × tętno spoczynkowe + aktywność + 18,07)."
+          }
+        }
+      }
+    },
+    "method.vo2Max.inputs" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resting heart rate is the median of up to 7 valid nights within 14 days, at least 5. Activity is weekly workout minutes at 40% of heart rate reserve and above, over 28 days: from 20 minutes it adds 1.06, from 60 minutes 1.76, above 180 minutes 3.03."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tętno spoczynkowe to mediana do 7 ważnych nocy z 14 dni, co najmniej 5. Aktywność to minuty treningów w tygodniu od 40% rezerwy tętna, z 28 dni: od 20 minut dodaje 1,06, od 60 minut 1,76, powyżej 180 minut 3,03."
+          }
+        }
+      }
+    },
+    "method.vo2Max.limits" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limits: the estimate doesn't need a run, but it is less accurate (about ±5) and works for ages 20–79."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ograniczenia: szacunek nie wymaga biegu, ale jest mniej dokładny (około ±5) i działa w wieku 20–79 lat."
+          }
+        }
+      }
+    },
+    "method.vo2Max.source" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Source, in this order: the value measured by the strap, then its “last valid” one (we don't know the day it was measured, only the day of the workout it came with), both from the last 90 days. Without them, the app's estimate."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Źródło w tej kolejności: wartość zmierzona przez opaskę, potem jej „ostatnia ważna” (dnia pomiaru nie znamy, tylko dzień treningu, z którym przyszła), obie z ostatnich 90 dni. Bez nich szacunek aplikacji."
+          }
+        }
+      }
+    },
+    "noScore.inline" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "no score"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "brak wyniku"
+          }
+        }
+      }
+    },
+    "norm.after.days" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "usual range after %(count)lld day"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "usual range after %(count)lld days"
+                }
+              }
+            }
+          }
+        },
+        "pl" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "norma po %(count)lld dniach"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "norma po %(count)lld dniach"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "norma po %(count)lld dniach"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "norma po %(count)lld dniach"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "norm.after.nights" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "usual range after %(count)lld night"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "usual range after %(count)lld nights"
+                }
+              }
+            }
+          }
+        },
+        "pl" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "norma po %(count)lld nocach"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "norma po %(count)lld nocach"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "norma po %(count)lld nocach"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "norma po %(count)lld nocach"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "norm.partialDay" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "partial day"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "niepełny dzień"
+          }
+        }
+      }
+    },
+    "norm.until" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "by %(time)@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "do %(time)@"
+          }
+        }
+      }
+    },
+    "norm.usual" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "usually %(range)@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "zwykle %(range)@"
+          }
+        }
+      }
+    },
+    "norm.usual.until" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "usually %(range)@ by %(time)@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "zwykle do %(time)@ %(range)@"
+          }
+        }
+      }
+    },
+    "notice.neverSynced.message" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep the strap close to the phone, close Zepp and sync."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trzymaj opaskę blisko telefonu, zamknij Zepp i zsynchronizuj."
+          }
+        }
+      }
+    },
+    "notice.neverSynced.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your data isn't complete yet"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dane nie są jeszcze kompletne"
+          }
+        }
+      }
+    },
+    "notice.stale.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "It's been a while since the last sync"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dawno bez synchronizacji"
+          }
+        }
+      }
+    },
+    "notice.sync" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sync"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synchronizuj"
+          }
+        }
+      }
+    },
+    "part.afterWake" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "After waking"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Po przebudzeniu"
+          }
+        }
+      }
+    },
+    "part.age" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Age"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wiek"
+          }
+        }
+      }
+    },
+    "part.appEstimate" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The app's estimate"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Szacunek aplikacji"
+          }
+        }
+      }
+    },
+    "part.average42" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "42-day average, TRIMP"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Średnia z 42 dni, TRIMP"
+          }
+        }
+      }
+    },
+    "part.average7" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "7-day average, TRIMP"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Średnia z 7 dni, TRIMP"
+          }
+        }
+      }
+    },
+    "part.awake" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Awake during the night"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Czuwanie w nocy"
+          }
+        }
+      }
+    },
+    "part.continuity" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continuity"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ciągłość"
+          }
+        }
+      }
+    },
+    "part.duration" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Duration"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Długość"
+          }
+        }
+      }
+    },
+    "part.exerciseTook" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taken by exercise"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wysiłek zabrał"
+          }
+        }
+      }
+    },
+    "part.hardTraining" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hard workout"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ciężki trening"
+          }
+        }
+      }
+    },
+    "part.highLow" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Highest and lowest"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Najwyżej i najniżej"
+          }
+        }
+      }
+    },
+    "part.highLow.value" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%(high)@ and %(low)@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%(high)@ i %(low)@"
+          }
+        }
+      }
+    },
+    "part.living" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Just being awake"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zwykłe czuwanie"
+          }
+        }
+      }
+    },
+    "part.nightNotWorn" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "night without the strap, estimate"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "noc bez opaski, szacunek"
+          }
+        }
+      }
+    },
+    "part.noEstimate" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No estimate"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bez szacunku"
+          }
+        }
+      }
+    },
+    "part.note" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Note"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uwaga"
+          }
+        }
+      }
+    },
+    "part.points" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%(count)lld pt"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%(count)lld pts"
+                }
+              }
+            }
+          }
+        },
+        "pl" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%(count)lld pkt"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%(count)lld pkt"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%(count)lld pkt"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%(count)lld pkt"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "part.recentLoad" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Load of recent days"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obciążenie ostatnich dni"
+          }
+        }
+      }
+    },
+    "part.recoveryNoLoad" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recovery without load"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Regeneracja bez obciążenia"
+          }
+        }
+      }
+    },
+    "part.restingHeartRate" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resting heart rate"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tętno spoczynkowe"
+          }
+        }
+      }
+    },
+    "part.sinceHard" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Since the hard workout"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Od ciężkiego treningu"
+          }
+        }
+      }
+    },
+    "part.sinceHard.value" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%(since)@ of %(needed)@ h"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%(since)@ z %(needed)@ godz."
+          }
+        }
+      }
+    },
+    "part.sleep" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sleep"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sen"
+          }
+        }
+      }
+    },
+    "part.sleepAdded" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Added by sleep"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sen dodał"
+          }
+        }
+      }
+    },
+    "part.sleepNeed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sleep need"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Potrzeba snu"
+          }
+        }
+      }
+    },
+    "part.stressThreshold" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stress threshold"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Próg stresu"
+          }
+        }
+      }
+    },
+    "part.stressTook" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taken by stress"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stres zabrał"
+          }
+        }
+      }
+    },
+    "part.threshold.default" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%(value)@, default"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%(value)@, domyślny"
+          }
+        }
+      }
+    },
+    "part.threshold.personal" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%(value)@, yours"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%(value)@, Twój"
+          }
+        }
+      }
+    },
+    "part.trainingDays" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Days with a workout"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dni z treningiem"
+          }
+        }
+      }
+    },
+    "part.weeklyMinutes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Workout minutes per week"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minuty treningu w tygodniu"
+          }
+        }
+      }
+    },
+    "part.wornDays" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Days with the strap"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dni z opaską"
+          }
+        }
+      }
+    },
+    "part.wornDays.value" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%(worn)lld of %(total)lld"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%(worn)lld z %(total)lld"
+          }
+        }
+      }
+    },
+    "part.yesterdayNotWorn" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "no strap yesterday"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "wczoraj bez opaski"
+          }
+        }
+      }
+    },
+    "profile.age" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "age"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "wiek"
+          }
+        }
+      }
+    },
+    "profile.height" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "height"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "wzrost"
+          }
+        }
+      }
+    },
+    "profile.sex" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "sex"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "płeć"
+          }
+        }
+      }
+    },
+    "profile.weight" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "weight"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "waga"
+          }
+        }
+      }
+    },
+    "readiness.noRecovery" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No score, because there is no recovery yet. Nights with the strap: %(nights)lld of %(needed)lld."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brak wyniku, bo nie ma jeszcze regeneracji. Noce z opaską: %(nights)lld z %(needed)lld."
+          }
+        }
+      }
+    },
+    "recovery.basis" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What the comparison is based on"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Na czym opiera się porównanie"
+          }
+        }
+      }
+    },
+    "recovery.contributors" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contributors"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Składniki"
+          }
+        }
+      }
+    },
+    "recovery.disclaimer" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This is an estimate against your own nights, not a medical device. The score will differ from Zepp's."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To szacunek na tle Twoich własnych nocy, nie wyrób medyczny. Wynik będzie się różnił od Zepp."
+          }
+        }
+      }
+    },
+    "recovery.hint" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opens what makes up the score"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otwiera składniki wyniku"
+          }
+        }
+      }
+    },
+    "recovery.learningNote" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Learning your usual range: %(nights)lld of %(full)lld nights."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uczę się Twojej normy: %(nights)lld z %(full)lld nocy."
+          }
+        }
+      }
+    },
+    "recovery.learningNote.mayChange" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%(note)@ The score may still change."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%(note)@ Wynik może się jeszcze zmieniać."
+          }
+        }
+      }
+    },
+    "recovery.noData" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "There is no data for this day."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie ma danych z tego dnia."
+          }
+        }
+      }
+    },
+    "recovery.noNightYet" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No data for last night yet. Pull the screen down to load it."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie ma jeszcze danych z tej nocy. Pociągnij ekran w dół, żeby je pobrać."
+          }
+        }
+      }
+    },
+    "recoveryVersusReadiness" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recovery tells you how your body got through the night. Training readiness also takes away the cost of your recent workouts."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Regeneracja mówi, jak ciało zniosło noc, a gotowość do treningu odejmuje od niej jeszcze koszt ostatnich treningów."
+          }
+        }
+      }
+    },
+    "score.afterWake" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%(value)@ after waking"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Po przebudzeniu %(value)@"
+          }
+        }
+      }
+    },
+    "score.fromApp" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calculated in the app"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wyliczona w aplikacji"
+          }
+        }
+      }
+    },
+    "score.fromStrap" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "From the strap"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Z opaski"
+          }
+        }
+      }
+    },
+    "sleepScore.withheld.noNight" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No sleep recorded this night."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brak zapisanego snu tej nocy."
+          }
+        }
+      }
+    },
+    "sleepScore.withheld.unknownLength" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The length of this sleep is unknown."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie znamy długości tego snu."
+          }
+        }
+      }
+    },
+    "sync.last" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synced %(time)@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synchronizacja %(time)@"
+          }
+        }
+      }
+    },
+    "sync.never" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No full sync yet"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeszcze bez pełnej synchronizacji"
+          }
+        }
+      }
+    },
+    "verdict.better" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Better than usual"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lepiej niż zwykle"
+          }
+        }
+      }
+    },
+    "verdict.muchWeaker" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Much weaker than usual"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dużo słabiej niż zwykle"
+          }
+        }
+      }
+    },
+    "verdict.usual" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "As usual"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jak zwykle"
+          }
+        }
+      }
+    },
+    "verdict.weaker" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weaker than usual"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Słabiej niż zwykle"
+          }
+        }
+      }
+    },
+    "vo2Max.source.estimate" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The app's estimate"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Szacunek aplikacji"
+          }
+        }
+      }
+    },
+    "vo2Max.source.estimate.range" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The app's estimate, %(low)lld–%(high)lld"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Szacunek aplikacji, %(low)lld–%(high)lld"
+          }
+        }
+      }
+    },
+    "vo2Max.source.lastValid" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "From the strap, last valid, with the workout on %(date)@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Z opaski, ostatnia ważna, z treningiem %(date)@"
+          }
+        }
+      }
+    },
+    "vo2Max.source.strap" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "From the strap, workout on %(date)@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Z opaski, trening %(date)@"
+          }
+        }
+      }
+    },
+    "vo2Max.spoken" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%(value)lld milliliters per kilogram per minute"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%(value)lld mililitrów na kilogram na minutę"
+          }
+        }
+      }
+    },
+    "vo2Max.withheld.age" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The formula works for ages 20–79."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wzór działa w wieku 20–79 lat."
+          }
+        }
+      }
+    },
+    "vo2Max.withheld.nights" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nights with a resting heart rate: %(have)lld of %(need)lld in the last 14 days."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noce z tętnem spoczynkowym: %(have)lld z %(need)lld w ostatnich 14 dniach."
+          }
+        }
+      }
+    },
+    "vo2Max.withheld.profile" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add to your profile: %(fields)@."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uzupełnij w profilu: %(fields)@."
+          }
+        }
+      }
+    },
+    "vo2Max.withheld.unbelievable" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "These data don't give a believable result. Check your profile."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Z tych danych nie wychodzi wiarygodny wynik. Sprawdź profil."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>$(PRODUCT_BUNDLE_IDENTIFIER).refresh</string>
+	</array>
+	<key>CFBundleDisplayName</key>
+	<string>Helio Monitor</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>en</string>
+		<string>pl</string>
+	</array>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Helio Monitor connects to your Amazfit Helio Strap over Bluetooth to read your heart rate, sleep and other measurements.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>With “Always”, your iPhone notices a visit to a workout place even when only the strap detected the workout. Your location stays on the phone, and no route is recorded.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Your location is checked when you add a workout place, and once at the start of a workout so that it gets its type by itself. It stays on the phone, and no route is recorded.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>bluetooth-central</string>
+		<string>fetch</string>
+	</array>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>LaunchBackground</string>
+	</dict>
+	<key>UIUserInterfaceStyle</key>
+	<string>Dark</string>
+</dict>
+</plist>

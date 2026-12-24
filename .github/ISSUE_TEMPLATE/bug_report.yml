@@ -1,0 +1,49 @@
+name: Bug
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never paste your strap key, Zepp password or real health data here.** Issues are public.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to repeat it
+      placeholder: |
+        1. Open Trends
+        2. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: data
+    attributes:
+      label: Does it also happen with sample data?
+      options: ["Yes", "No", "I did not check"]
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: iPhone or simulator, iOS version, strap firmware
+      placeholder: iPhone 17, iOS 27.2, firmware 3.27.0.1
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Screenshot or log
+      description: Hide anything private first. Lines of the connection log are welcome once you have read them.
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Private data
+      options:
+        - label: There is no strap key, password or real health data in this issue.
+          required: true

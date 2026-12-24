@@ -1,0 +1,37 @@
+name: Firmware report
+description: Tell others what works with your Helio Strap
+labels: [firmware]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Good news counts too. **Never paste your strap key or real health data.**
+  - type: input
+    id: firmware
+    attributes:
+      label: Strap firmware
+      description: In the app under Strap, or from `scripts/probe.sh info`.
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: iPhone and iOS version, or Mac and macOS version
+    validations:
+      required: true
+  - type: checkboxes
+    id: works
+    attributes:
+      label: What works?
+      options:
+        - label: The key is accepted
+        - label: The first sync finishes
+        - label: Nights with sleep stages
+        - label: Live heart rate
+        - label: Sync in the background
+        - label: Strap alarms
+        - label: Import from a Zepp export
+  - type: textarea
+    id: notes
+    attributes:
+      label: What does not work, or anything else worth knowing

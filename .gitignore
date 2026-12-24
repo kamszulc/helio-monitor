@@ -1,0 +1,20 @@
+.DS_Store
+build/
+.build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.omc/
+.env*
+*.p8
+*.p12
+*.mobileprovision
+# Dane osobiste i klucz opaski nigdy nie trafiają do repo
+auth_key*
+*.authkey
+dumps/
+*.sqlite
+*.sqlite-*
+export*.csv
+# Własny podpis i bundle id (wzór: Local.example.xcconfig)
+ios/Config/Local.xcconfig
